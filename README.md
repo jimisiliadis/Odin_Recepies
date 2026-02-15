@@ -1,1 +1,1 @@
-# Odin_Recepies
+# My first Odin Procect task. Odin Recepies website "Project 1"
